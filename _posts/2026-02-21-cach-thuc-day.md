@@ -22,4 +22,4 @@ Một chút dọn dẹp nhà cửa, một chút vệ sinh cá nhân, ngồi th�
 
 Rồi sau đó là đăng nhập vào bộ môn giả lập rộng lớn này, dưới dạng một thể thống nhất.
 
-![cover](/assets/images/cach-thuc-day-cover.jpeg)
+![cover]({{ site.baseurl }}/assets/images/cach-thuc-day-cover.jpeg)

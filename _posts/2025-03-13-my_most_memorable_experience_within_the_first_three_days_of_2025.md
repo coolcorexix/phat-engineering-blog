@@ -6,7 +6,7 @@ categories: []
 ---
 is memorable and hardest to digest though.
 
-![Alt text for the image](/assets/images/post-march-2025.png)
+![Alt text for the image]({{ site.baseurl }}/assets/images/post-march-2025.png)
 
 This year I started out the year wishing that I would travel more and shuffle up my life given that 2024 has been a pretty defensive year. I and wifey took our son first to her hometown and we got invited to a farm by a friend. The idea was simple: get there and have a big meal with lots of relatives and friends. But as I was expecting all along, we would have to prepare everything including catching a big fish in the pond using net, kill and cook. I never think it would be such stressful. By the time the fish got chopped into ingredients for 3 meals, I almost throw off. 
 

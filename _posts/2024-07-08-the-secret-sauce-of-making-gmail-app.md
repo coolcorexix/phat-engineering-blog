@@ -8,9 +8,9 @@ Gmail is very strict about what you can do with their UI. They have a lot of sec
 
 In this article, we will be trying to solve 2 problems:
 1. Gmail does not allow to reassign `innerHTML`.
-![Alt text for the image](/assets/images/post2-1.png)
+![Alt text for the image]({{ site.baseurl }}/assets/images/post2-1.png)
 2. Gmail does not allow to create new `Worker` service.
-![Alt text for the image](/assets/images/post2-2.png)
+![Alt text for the image]({{ site.baseurl }}/assets/images/post2-2.png)
 
 Personal context: I am trying to make an extension that use AntD design components and under the hood they use all kind of operations that require trusted policies like assigning innerHTML, create new Worker service and so on. Apparently Gmail won't allow you to do it easily. But it does not mean that is impossible. Let's see how we can solve these problems.
 

@@ -137,32 +137,32 @@ image: /assets/images/handwritten-notes/page-000.webp
   </div>
 
   <div class="handwritten-viewer">
-    <img src="/assets/images/handwritten-notes/page-000.webp" alt="Handwritten notes page 1" loading="lazy">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-000.webp" alt="Handwritten notes page 1" loading="lazy">
   </div>
 
   <div class="handwritten-actions">
-    <a href="/assets/images/handwritten-notes/page-000.webp" download target="_blank" rel="noopener">Download current page</a>
-    <a href="/assets/images/handwritten-notes/page-000.webp" target="_blank" rel="noopener">Open in new tab</a>
+    <a href="{{ site.baseurl }}/assets/images/handwritten-notes/page-000.webp" download target="_blank" rel="noopener">Download current page</a>
+    <a href="{{ site.baseurl }}/assets/images/handwritten-notes/page-000.webp" target="_blank" rel="noopener">Open in new tab</a>
   </div>
 
   <div class="handwritten-thumbs" aria-label="Page thumbnails">
     <button type="button" class="handwritten-thumb is-active" data-index="0">
-      <img src="/assets/images/handwritten-notes/page-000.webp" alt="Page 1 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-000.webp" alt="Page 1 thumbnail" loading="lazy">
     </button>
     <button type="button" class="handwritten-thumb" data-index="1">
-      <img src="/assets/images/handwritten-notes/page-001.webp" alt="Page 2 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-001.webp" alt="Page 2 thumbnail" loading="lazy">
     </button>
     <button type="button" class="handwritten-thumb" data-index="2">
-      <img src="/assets/images/handwritten-notes/page-002.webp" alt="Page 3 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-002.webp" alt="Page 3 thumbnail" loading="lazy">
     </button>
     <button type="button" class="handwritten-thumb" data-index="3">
-      <img src="/assets/images/handwritten-notes/page-003.webp" alt="Page 4 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-003.webp" alt="Page 4 thumbnail" loading="lazy">
     </button>
     <button type="button" class="handwritten-thumb" data-index="4">
-      <img src="/assets/images/handwritten-notes/page-004.webp" alt="Page 5 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-004.webp" alt="Page 5 thumbnail" loading="lazy">
     </button>
     <button type="button" class="handwritten-thumb" data-index="5">
-      <img src="/assets/images/handwritten-notes/page-005.webp" alt="Page 6 thumbnail" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-005.webp" alt="Page 6 thumbnail" loading="lazy">
     </button>
   </div>
 </div>
@@ -170,12 +170,12 @@ image: /assets/images/handwritten-notes/page-000.webp
 <noscript>
   <p><strong>Heads up:</strong> Enable JavaScript to use the interactive gallery. Until then, here are the pages inline.</p>
   <div>
-    <img src="/assets/images/handwritten-notes/page-000.webp" alt="Page 1 static view">
-    <img src="/assets/images/handwritten-notes/page-001.webp" alt="Page 2 static view">
-    <img src="/assets/images/handwritten-notes/page-002.webp" alt="Page 3 static view">
-    <img src="/assets/images/handwritten-notes/page-003.webp" alt="Page 4 static view">
-    <img src="/assets/images/handwritten-notes/page-004.webp" alt="Page 5 static view">
-    <img src="/assets/images/handwritten-notes/page-005.webp" alt="Page 6 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-000.webp" alt="Page 1 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-001.webp" alt="Page 2 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-002.webp" alt="Page 3 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-003.webp" alt="Page 4 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-004.webp" alt="Page 5 static view">
+    <img src="{{ site.baseurl }}/assets/images/handwritten-notes/page-005.webp" alt="Page 6 static view">
   </div>
 </noscript>
 

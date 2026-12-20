@@ -39,7 +39,7 @@ import certifi
 import markdown
 import yaml
 
-SITE_URL = "https://blogs.nemothecollector.dev"
+SITE_URL = "https://coolcorexix.github.io/phat-engineering-blog"
 SITE_TITLE = "Phat Or Nemo"
 GMAIL_USER = "coolcore.xix@gmail.com"
 FROM_NAME = "Phạm Huy Phát"
@@ -100,6 +100,7 @@ def absolutize(fragment):
 
 def build_message(meta, body, url, more):
     title = meta["title"]
+    body = body.replace("{{ site.baseurl }}", "")  # Liquid only Jekyll expands
     cover = meta.get("image")
     if cover:
         # The post repeats its cover at the bottom; in the email it sits on top instead.

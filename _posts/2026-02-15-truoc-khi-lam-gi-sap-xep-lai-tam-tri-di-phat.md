@@ -24,4 +24,4 @@ ngoài mấy cái đó thì nó như nào? Hay từ những pháp này thôi mì
 
 tất cả đã được bao gồm trong tour Trải nghiệm trái đất. Sau 30 năm, các khuôn mẫu của con đường riêng đã dần lộ ra đầy đủ, hãy cứ đi và vui chơi nhưng để ý chân mình đang ở đâu.
 
-![cover](/assets/images/quy-nhon-2026.jpeg)
+![cover]({{ site.baseurl }}/assets/images/quy-nhon-2026.jpeg)

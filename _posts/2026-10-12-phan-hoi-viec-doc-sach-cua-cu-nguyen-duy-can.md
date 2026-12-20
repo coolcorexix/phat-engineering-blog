@@ -30,4 +30,4 @@ Nhiều người đứng đầu nhân loại đang nói về một tương lai m
 
 Tạm biệt cụ nhé. Cảm ơn cụ đã ghé thăm Tổ sáng hôm nay, biết đâu hạt bụi tạo nên cụ cũng đang ở gần bên cháu lúc này.
 
-![cover](/assets/images/viec-doc-sach-cover.jpg)
+![cover]({{ site.baseurl }}/assets/images/viec-doc-sach-cover.jpg)

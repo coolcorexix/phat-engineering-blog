@@ -23,8 +23,8 @@ email: coolcore.xix@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   I journal my whole process of having fun with my programming skills. Your help to spread my work to others mean a lot to me, t___ y__
 tagline: make the most out of my software engineer grinding
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/phat-engineering-blog" # the subpath of your site, e.g. /blog
+url: "https://coolcorexix.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 threads_username: nemothecollector
 twitter:
   username: phamhuyphat

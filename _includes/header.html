@@ -7,7 +7,7 @@
     {%- assign titles_size = site.pages | map: 'title' | join: '' | size -%}
 
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">
-      <img style="height: 48px; width: 48px; padding-right: 8px;" src="/assets/images/logo.svg"
+      <img style="height: 48px; width: 48px; padding-right: 8px;" src="{{ '/assets/images/logo.svg' | relative_url }}"
         alt="{{ site.title | escape }}" class="site-logo" />&nbsp;
       {{ site.title | escape }}</a>
 
